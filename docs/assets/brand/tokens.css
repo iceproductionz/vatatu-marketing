@@ -1,0 +1,18 @@
+:root {
+  --vt-ink: #17202C;
+  --vt-chalk: #F6F4EF;
+  --vt-coral: #E0674A;
+  --vt-green: #1E6B52;
+  --vt-green-light: #3FA37F;
+  --vt-marigold: #E2A229;
+  --vt-muted: #5B6470;
+  --vt-muted-on-dark: #B7BEC7;
+  --vt-surface: #FFFFFF;
+  --vt-border: #E4E0D7;
+  --vt-font-display: Sora, system-ui, sans-serif;
+  --vt-font-body: Inter, system-ui, sans-serif;
+  --vt-radius-sm: 12px;
+  --vt-radius-md: 20px;
+  --vt-radius-lg: 40px;
+  --vt-radius-pill: 999px;
+}
