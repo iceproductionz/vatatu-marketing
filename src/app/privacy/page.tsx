@@ -34,17 +34,17 @@ export default function PrivacyPage() {
 
           <h2>What data we collect</h2>
           <p>
-            When the email update list is live, we collect only the email address you choose to
-            submit. If you email us directly, we keep the email address and message you send so we
-            can reply.
+            This website does not use web forms or collect personal data automatically. If you
+            email us directly at <a href="mailto:hello@vatatu.co">hello@vatatu.co</a> or{" "}
+            <a href="mailto:privacy@vatatu.co">privacy@vatatu.co</a>, we keep your email address
+            and message so we can reply.
           </p>
 
           <h2>Why we collect it</h2>
           <p>
-            We use your email address only to send occasional updates about Vatatu Limited and our
-            products, including Kept, or to respond to a project enquiry. Our lawful basis under UK
-            GDPR is your consent for the update list, and legitimate interest or steps taken at your
-            request for direct enquiries.
+            We use your email address only to respond to your project enquiry, answer your
+            question, or let you know about Kept limited trials if you asked us to. Our lawful
+            basis under UK GDPR is legitimate interest or steps taken at your request.
           </p>
 
           <h2>Cookies and analytics</h2>
@@ -55,8 +55,8 @@ export default function PrivacyPage() {
 
           <h2>How long we keep your data</h2>
           <p>
-            We keep your email address on the update list until you unsubscribe or ask us to delete
-            it. Every update email includes a clear unsubscribe link.
+            We keep email correspondence only for as long as needed to handle your enquiry or
+            ongoing project, or until you ask us to delete it.
           </p>
 
           <h2>Your rights</h2>

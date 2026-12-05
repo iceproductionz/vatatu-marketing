@@ -14,19 +14,11 @@
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@aws-amplify/backend": "^1.25.1",
-    "@aws-amplify/backend-cli": "^1.10.1",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "aws-cdk-lib": "^2.257.0",
-    "constructs": "^10.6.0",
     "eslint": "^9.25.0",
     "eslint-config-next": "^15.3.1",
     "typescript": "^5.8.3"
-  },
-  "overrides": {
-    "@aws-cdk/toolkit-lib": "^1.40.0",
-    "@opentelemetry/core": "^2.0.0"
   }
 }

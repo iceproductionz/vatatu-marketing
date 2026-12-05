@@ -23,11 +23,6 @@ pnpm-debug.log*
 .env
 .env*.local
 
-# amplify
-/.amplify/
-/amplify_outputs.json
-/.npm/
-
 # typescript
 *.tsbuildinfo
 next-env.d.ts

@@ -18,17 +18,15 @@ Own products include **Kept** (a family organiser app) and **Chikara Intelligenc
 | `docs/assets/social/` | `og-image.png` share image (1200 × 630). |
 | `docs/assets/brand/` | Colour, font and radius tokens (`tokens.css`, `tokens.json`). |
 
-| `src/app/` | Next.js App Router pages (`page.tsx`, `privacy/page.tsx`), `api/subscribe/route.ts`, `robots.ts`, `sitemap.ts`, `layout.tsx`, and `globals.css`. |
-| `src/components/` | Shared UI components (`Header.tsx`, `Footer.tsx`, `SignupForm.tsx`, `WorkShowcase.tsx`). |
+| `src/app/` | Next.js App Router pages (`page.tsx`, `privacy/page.tsx`), `robots.ts`, `sitemap.ts`, `layout.tsx`, and `globals.css`. |
+| `src/components/` | Shared UI components (`Header.tsx`, `Footer.tsx`, `WorkShowcase.tsx`). |
 | `src/data/work.ts` | Structured work catalogue separating ventures from client and external delivery. |
-| `amplify/` | AWS Amplify Gen 2 data backend (`backend.ts`, `data/resource.ts`) storing email sign-ups in DynamoDB. |
 | `public/` | Public static assets (favicons, `og-image.png`, reversed logo SVGs, and product screenshots). |
-| `amplify.yml` | AWS Amplify Gen 2 full-stack build and artifact configuration. |
+| `amplify.yml` | AWS Amplify Hosting build and artifact configuration. |
 
-The site uses **Next.js (App Router, TypeScript)** with a minimal **AWS Amplify Gen 2** DynamoDB data backend.
+The site uses **Next.js (App Router, TypeScript)** deployed on **AWS Amplify Hosting** (no backend database or forms; visitors email `hello@vatatu.co` directly).
 
 - Install dependencies: `npm install`
-- Run Amplify local sandbox (generates `amplify_outputs.json`): `npx ampx sandbox`
 - Run locally: `npm run dev` (opens at `http://localhost:3000`)
 - Lint: `npm run lint`
 - Production build: `npm run build`

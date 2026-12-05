@@ -93,13 +93,13 @@ export const WORK_ITEMS: WorkItem[] = [
     summary:
       "Consumer product. Kept is a calm family organiser app built around everyday planning, community support, and SEND-friendly routines so schedules and household admin stay in one reliable place.",
     outcome:
-      "Currently in limited trials and active engineering at Vatatu Limited. Join the update list to hear when new trial spots open.",
+      "Currently in limited trials and active engineering at Vatatu Limited. Email hello@vatatu.co if you would like to hear when new trial places open.",
     stack: ["Planning", "Family", "Community", "SEND", "Web & mobile"],
     preview: "kept",
     links: [
       {
-        label: "Join limited trials list",
-        href: "#updates",
+        label: "Email about Kept trials",
+        href: "mailto:hello@vatatu.co?subject=Kept%20limited%20trials",
         external: false,
       },
     ],
