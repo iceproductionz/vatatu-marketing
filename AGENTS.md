@@ -4,9 +4,9 @@ Guidance for AI coding agents working in this repo.
 
 ## What this is
 
-The marketing site for **Vatatu Limited**, a small UK software house. Vatatu means "three" in Shona. The company builds its own products (starting with **Kept**, a family organiser app) and takes on a few client projects: websites and software for small businesses, and software for industrial estates.
+The marketing site for **Vatatu Limited**, a UK software house building products, bespoke web applications, APIs, and cloud platforms. Motto: **Software for family, people, and growth.** Approach: **We plan, we deliver, and we offer ongoing support.**
 
-The first release is a **holding page**. It has a hero with an email sign-up, a "What we're working on" section, a "Why Vatatu?" section, and a footer with the company details.
+Own products include **Kept** (a family organiser app) and **Chikara Intelligence** (a B2B people and organisation intelligence platform), alongside client delivery across web applications, APIs, and cloud platforms.
 
 ## Repo layout
 
@@ -18,7 +18,20 @@ The first release is a **holding page**. It has a hero with an email sign-up, a 
 | `docs/assets/social/` | `og-image.png` share image (1200 × 630). |
 | `docs/assets/brand/` | Colour, font and radius tokens (`tokens.css`, `tokens.json`). |
 
-The site stack hasn't been chosen yet. When it is, add the build, run and test commands here.
+| `src/app/` | Next.js App Router pages (`page.tsx`, `privacy/page.tsx`), `api/subscribe/route.ts`, `robots.ts`, `sitemap.ts`, `layout.tsx`, and `globals.css`. |
+| `src/components/` | Shared UI components (`Header.tsx`, `Footer.tsx`, `SignupForm.tsx`, `WorkShowcase.tsx`). |
+| `src/data/work.ts` | Structured work catalogue separating ventures from client and external delivery. |
+| `amplify/` | AWS Amplify Gen 2 data backend (`backend.ts`, `data/resource.ts`) storing email sign-ups in DynamoDB. |
+| `public/` | Public static assets (favicons, `og-image.png`, reversed logo SVGs, and product screenshots). |
+| `amplify.yml` | AWS Amplify Gen 2 full-stack build and artifact configuration. |
+
+The site uses **Next.js (App Router, TypeScript)** with a minimal **AWS Amplify Gen 2** DynamoDB data backend.
+
+- Install dependencies: `npm install`
+- Run Amplify local sandbox (generates `amplify_outputs.json`): `npx ampx sandbox`
+- Run locally: `npm run dev` (opens at `http://localhost:3000`)
+- Lint: `npm run lint`
+- Production build: `npm run build`
 
 ## Brand rules
 
@@ -41,7 +54,7 @@ The site stack hasn't been chosen yet. When it is, add the build, run and test c
 These are must-follows. Flag any change that would break them.
 
 1. **No client names without written permission.** Don't name any client or prospect on the site, or in this repo. Work covered by an NDA stays generic until the owner confirms it can be shared.
-2. **Company details in the footer.** UK law requires the registered name (Vatatu Limited), company number, registered office address and place of registration (England and Wales). Keep these on every page. Leave the placeholders in until the real values are provided.
+2. **Company details in the footer.** Show the registered name (Vatatu Limited), company number (17618314), and place of registration (England and Wales) on every page. Do not publish the registered office address on the site (it is a home address; only add an address if a commercial/virtual registered office is provided).
 3. **Privacy notice before collecting data.** The email sign-up must link to a privacy notice and must not go live until one exists (UK GDPR). Collect only the email address. No pre-ticked consent boxes.
 4. **Cookies.** Don't add analytics or tracking cookies without a consent banner. Prefer cookieless analytics.
 5. **Accessibility.** Aim for WCAG 2.2 AA. Use real buttons, links and labels, keep text contrast at 4.5:1 or better, make touch targets at least 44px, and use a single-column layout on phones.
