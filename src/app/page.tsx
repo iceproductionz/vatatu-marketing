@@ -5,7 +5,7 @@ import { WorkShowcase } from "@/components/WorkShowcase";
 export default function HomePage() {
   return (
     <main id="main">
-      <section className="hero" aria-labelledby="hero-heading">
+      <section className="hero" id="updates" aria-labelledby="hero-heading">
         <div className="container hero-grid">
           <div className="hero-copy">
             <p className="eyebrow">
@@ -24,19 +24,7 @@ export default function HomePage() {
               APIs, and cloud platforms. We plan, we deliver, and we offer ongoing support.
             </p>
 
-            <div className="hero-actions">
-              <a href="#contact" className="btn btn-primary">
-                Start a project
-              </a>
-              <a href="#work" className="btn btn-secondary">
-                See our work
-              </a>
-            </div>
-
-            <p className="hero-sublink">
-              Interested in Kept limited trials?{" "}
-              <a href="#updates">Join the product update list</a>.
-            </p>
+            <SignupForm />
           </div>
 
           <aside className="hero-visual" aria-label="Vatatu brand mark and focus areas">
@@ -98,44 +86,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="proof-strip" aria-label="Proof at a glance">
-        <div className="container">
-          <div className="proof-grid">
-            <div className="proof-card">
-              <span className="proof-accent green" aria-hidden="true" />
-              <p className="proof-value">1.7M+</p>
-              <p className="proof-label">
-                Daily-refreshed profiles indexed on Chikara Intelligence
-              </p>
-            </div>
-
-            <div className="proof-card">
-              <span className="proof-accent marigold" aria-hidden="true" />
-              <p className="proof-value">5M+</p>
-              <p className="proof-label">
-                Global public and private organisations tracked in production
-              </p>
-            </div>
-
-            <div className="proof-card">
-              <span className="proof-accent coral" aria-hidden="true" />
-              <p className="proof-value">GDS &amp; FHIR</p>
-              <p className="proof-label">
-                UK public-sector and healthcare API standards delivered live
-              </p>
-            </div>
-
-            <div className="proof-card">
-              <span className="proof-accent chalk" aria-hidden="true" />
-              <p className="proof-value">End to end</p>
-              <p className="proof-label">
-                Plan, deliver, and ongoing cloud support from senior engineers
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="section" id="working-on" aria-labelledby="working-on-heading">
         <div className="container">
           <div className="section-header">
@@ -159,18 +109,18 @@ export default function HomePage() {
               <div className="card-top">
                 <span className="badge">
                   <span className="dot dot-coral" aria-hidden="true" />
-                  Ventures
+                  Own products
                 </span>
-                <span className="card-meta">In-house products</span>
+                <span className="card-meta">In-house ventures</span>
               </div>
               <h3>Kept &amp; Chikara Intelligence</h3>
               <p className="card-body">
                 We build and run our own products from idea to production, including Kept (our
-                family, community, and SEND organiser app in limited trials) and Chikara
-                Intelligence (a live B2B people and organisation intelligence platform).
+                family organiser app, target [LAUNCH DATE]) and Chikara Intelligence (a live B2B
+                people and organisation intelligence platform).
               </p>
               <ul className="card-list">
-                <li>Kept in limited trials for calm family and SEND planning</li>
+                <li>Kept for calm family schedules, routines, and household admin</li>
                 <li>Chikara Intelligence tracking millions of live profiles and signals</li>
                 <li>Product strategy, engineering, and cloud operations in-house</li>
               </ul>
@@ -232,10 +182,10 @@ export default function HomePage() {
               </span>
               Selected work
             </p>
-            <h2 id="work-heading">Ventures we build. Platforms we deliver.</h2>
+            <h2 id="work-heading">Own products and external client delivery, clearly separated.</h2>
             <p>
-              Our in-house ventures sit in one track, and our external client and contract
-              engineering sits in another. Filter below to inspect each side.
+              Everything we build independently sits in one track, and our external client and
+              contract engineering sits in another. Filter below to inspect each side.
             </p>
           </div>
 
@@ -268,10 +218,7 @@ export default function HomePage() {
 
           <div className="why-grid">
             <article className="why-card">
-              <div className="why-top">
-                <span className="why-accent coral" aria-hidden="true" />
-                <span className="why-step">01</span>
-              </div>
+              <span className="why-accent coral" aria-hidden="true" />
               <h3>We plan</h3>
               <p className="card-body">
                 We start by understanding your business, your users, and the problem worth solving.
@@ -281,10 +228,7 @@ export default function HomePage() {
             </article>
 
             <article className="why-card">
-              <div className="why-top">
-                <span className="why-accent green" aria-hidden="true" />
-                <span className="why-step">02</span>
-              </div>
+              <span className="why-accent green" aria-hidden="true" />
               <h3>We deliver</h3>
               <p className="card-body">
                 We build and ship in steady, visible steps with no hand-offs or agency layers. You
@@ -294,40 +238,13 @@ export default function HomePage() {
             </article>
 
             <article className="why-card">
-              <div className="why-top">
-                <span className="why-accent marigold" aria-hidden="true" />
-                <span className="why-step">03</span>
-              </div>
+              <span className="why-accent marigold" aria-hidden="true" />
               <h3>Ongoing support</h3>
               <p className="card-body">
                 We do not disappear once your site or app goes live. We stay on hand for updates,
                 improvements, hosting care, and day-to-day support as your business grows.
               </p>
             </article>
-          </div>
-        </div>
-      </section>
-
-      <section className="section" id="updates" aria-labelledby="updates-heading">
-        <div className="container">
-          <div className="updates-band">
-            <div>
-              <p className="eyebrow">
-                <span className="eyebrow-dots" aria-hidden="true">
-                  <span className="dot dot-coral" />
-                  <span className="dot dot-green" />
-                  <span className="dot dot-marigold" />
-                </span>
-                Product updates
-              </p>
-              <h2 id="updates-heading">Follow Kept limited trials and product notes.</h2>
-              <p className="hero-lead">
-                Leave your email to hear when new limited trial places open for Kept and when we
-                share updates across Vatatu Limited.
-              </p>
-            </div>
-
-            <SignupForm />
           </div>
         </div>
       </section>
@@ -349,20 +266,13 @@ export default function HomePage() {
                 Whether you need a bespoke web application, an API, or a cloud platform, send a
                 short note about what you are building and we will reply plainly.
               </p>
-
-              <ul className="engagement-list" aria-label="Ways to work with Vatatu">
-                <li>Fixed-scope product and platform builds</li>
-                <li>Embedded senior contract engineering</li>
-                <li>Ongoing support and cloud care</li>
-              </ul>
             </div>
-
             <div className="contact-actions">
               <a href="mailto:hello@vatatu.co" className="btn btn-primary">
                 Email hello@vatatu.co
               </a>
               <Link href="/#updates" className="btn btn-secondary">
-                Join update list
+                Follow product updates
               </Link>
             </div>
           </div>

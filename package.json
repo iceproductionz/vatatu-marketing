@@ -26,6 +26,7 @@
     "typescript": "^5.8.3"
   },
   "overrides": {
-    "@aws-cdk/toolkit-lib": "^1.40.0"
+    "@aws-cdk/toolkit-lib": "^1.40.0",
+    "@opentelemetry/core": "^2.0.0"
   }
 }
